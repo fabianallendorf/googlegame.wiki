@@ -1,1 +1,1 @@
-Welcome to the googlegame wiki! what
+Welcome to the googlegame wiki!
